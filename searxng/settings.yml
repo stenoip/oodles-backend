@@ -32,6 +32,11 @@ engines:
     shortcut: go
     disabled: false
 
+  - name: bing
+    engine: bing
+    shortcut: bi
+    disabled: false
+
   # Uses a lightweight layout that rarely triggers rate-limit blocks
   - name: duckduckgo
     engine: duckduckgo_lite
